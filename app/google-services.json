@@ -1,0 +1,63 @@
+{
+  "project_info": {
+    "project_number": "691844226554",
+    "firebase_url": "https://rozanamall-b105c.firebaseio.com",
+    "project_id": "rozanamall-b105c",
+    "storage_bucket": "rozanamall-b105c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:691844226554:android:74371bf1e818e32c",
+        "android_client_info": {
+          "package_name": "com.rozana.mall.rozanamall"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "691844226554-q61db42kmsvut4u0d5bpofkti43t6nup.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.rozana.mall.rozanamall",
+            "certificate_hash": "3cd4e1ed83fe267b5473ffbc3b498e31d9a2790c"
+          }
+        },
+        {
+          "client_id": "691844226554-cof3cm4ue8hm3gv9od288tg05ptd5eg6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.rozana.mall.rozanamall",
+            "certificate_hash": "2c6912bb1b9ee47dfc8b5b5474c224f1ffae8fa1"
+          }
+        },
+        {
+          "client_id": "691844226554-oovsgpanfatoolua9jed91m5o1q1smgg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwCzHUL-gppw6o5E8VxTza3L2eENKrNwo"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 2,
+          "other_platform_oauth_client": [
+            {
+              "client_id": "691844226554-oovsgpanfatoolua9jed91m5o1q1smgg.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

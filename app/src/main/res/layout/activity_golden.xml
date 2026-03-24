@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".Golden">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0">
+
+        <android.support.constraint.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:layout_editor_absoluteX="196dp"
+            tools:layout_editor_absoluteY="0dp">
+
+            <ImageView
+                android:id="@+id/btnRing"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginLeft="32dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnWeddingRing"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/btnWeddingRing"
+                app:layout_constraintTop_toTopOf="@+id/btnWeddingRing" />
+
+            <ImageView
+                android:id="@+id/btnWeddingRing"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginLeft="8dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="32dp"
+                app:layout_constraintBottom_toTopOf="@+id/btnGhawaysh"
+                app:layout_constraintEnd_toStartOf="@+id/btnRing"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@+id/btnHalak"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/btnMoreGolden"
+                app:layout_constraintEnd_toStartOf="@+id/btnSeries"
+                app:layout_constraintStart_toStartOf="@+id/btnGhawaysh"
+                app:layout_constraintTop_toBottomOf="@+id/btnGhawaysh" />
+
+            <ImageView
+                android:id="@+id/btnEsweraa"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnGhawaysh"
+                app:layout_constraintEnd_toEndOf="@+id/btnRing"
+                app:layout_constraintStart_toEndOf="@+id/btnGhawaysh"
+                app:layout_constraintTop_toTopOf="@+id/btnGhawaysh" />
+
+            <ImageView
+                android:id="@+id/btnKamel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnMoreGolden"
+                app:layout_constraintEnd_toEndOf="@+id/btnSeries"
+                app:layout_constraintStart_toEndOf="@+id/btnMoreGolden"
+                app:layout_constraintTop_toTopOf="@+id/btnMoreGolden" />
+
+            <ImageView
+                android:id="@+id/btnMoreGolden"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/btnKamel"
+                app:layout_constraintStart_toStartOf="@+id/btnHalak"
+                app:layout_constraintTop_toBottomOf="@+id/btnHalak" />
+
+            <ImageView
+                android:id="@+id/btnGhawaysh"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/btnHalak"
+                app:layout_constraintEnd_toStartOf="@+id/btnEsweraa"
+                app:layout_constraintStart_toStartOf="@+id/btnWeddingRing"
+                app:layout_constraintTop_toBottomOf="@+id/btnWeddingRing" />
+
+            <ImageView
+                android:id="@+id/btnSeries"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnHalak"
+                app:layout_constraintEnd_toEndOf="@+id/btnEsweraa"
+                app:layout_constraintStart_toEndOf="@+id/btnHalak"
+                app:layout_constraintTop_toTopOf="@+id/btnHalak" />
+
+            <TextView
+                android:id="@+id/textView47"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="دبلة"
+                app:layout_constraintBottom_toTopOf="@+id/btnGhawaysh"
+                app:layout_constraintEnd_toEndOf="@+id/btnWeddingRing"
+                app:layout_constraintStart_toStartOf="@+id/btnWeddingRing"
+                app:layout_constraintTop_toBottomOf="@+id/btnWeddingRing" />
+
+            <TextView
+                android:id="@+id/textView48"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="غوايش"
+                app:layout_constraintBottom_toTopOf="@+id/btnHalak"
+                app:layout_constraintEnd_toEndOf="@+id/btnGhawaysh"
+                app:layout_constraintStart_toStartOf="@+id/btnGhawaysh"
+                app:layout_constraintTop_toBottomOf="@+id/btnGhawaysh" />
+
+            <TextView
+                android:id="@+id/textView49"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="5dp"
+                android:layout_marginTop="8dp"
+                android:text="حلق"
+                app:layout_constraintBottom_toTopOf="@+id/btnMoreGolden"
+                app:layout_constraintEnd_toEndOf="@+id/btnHalak"
+                app:layout_constraintStart_toStartOf="@+id/btnHalak"
+                app:layout_constraintTop_toBottomOf="@+id/btnHalak" />
+
+            <TextView
+                android:id="@+id/textView50"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginTop="8dp"
+                android:text="طقم كامل"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/btnKamel"
+                app:layout_constraintStart_toStartOf="@+id/btnKamel"
+                app:layout_constraintTop_toBottomOf="@+id/btnKamel" />
+
+            <TextView
+                android:id="@+id/textView51"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="سلسلة"
+                app:layout_constraintBottom_toTopOf="@+id/btnKamel"
+                app:layout_constraintEnd_toEndOf="@+id/btnSeries"
+                app:layout_constraintStart_toStartOf="@+id/btnSeries"
+                app:layout_constraintTop_toBottomOf="@+id/btnSeries" />
+
+            <TextView
+                android:id="@+id/textView52"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="إسورة"
+                app:layout_constraintBottom_toTopOf="@+id/btnSeries"
+                app:layout_constraintEnd_toEndOf="@+id/btnEsweraa"
+                app:layout_constraintStart_toStartOf="@+id/btnEsweraa"
+                app:layout_constraintTop_toBottomOf="@+id/btnEsweraa" />
+
+            <TextView
+                android:id="@+id/textView53"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="خاتم"
+                app:layout_constraintBottom_toTopOf="@+id/btnEsweraa"
+                app:layout_constraintEnd_toEndOf="@+id/btnRing"
+                app:layout_constraintStart_toStartOf="@+id/btnRing"
+                app:layout_constraintTop_toBottomOf="@+id/btnRing" />
+        </android.support.constraint.ConstraintLayout>
+    </ScrollView>
+</android.support.constraint.ConstraintLayout>

@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".AccessoriesMen">
+
+    <ScrollView
+        android:id="@+id/scrollView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0">
+
+        <android.support.constraint.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/btnHezam"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginLeft="32dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnWatchM"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/btnWatchM"
+                app:layout_constraintTop_toTopOf="@+id/btnWatchM" />
+
+            <ImageView
+                android:id="@+id/btnOtherM"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/btnSunClassesM"
+                app:layout_constraintStart_toStartOf="@+id/btnScarfM"
+                app:layout_constraintTop_toBottomOf="@+id/btnScarfM" />
+
+            <ImageView
+                android:id="@+id/btnWatchM"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginLeft="8dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="32dp"
+                app:layout_constraintBottom_toTopOf="@+id/btnScarfM"
+                app:layout_constraintEnd_toStartOf="@+id/btnHezam"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@+id/btnScarfM"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/btnOtherM"
+                app:layout_constraintEnd_toStartOf="@+id/btnMahvazaM"
+                app:layout_constraintStart_toStartOf="@+id/btnWatchM"
+                app:layout_constraintTop_toBottomOf="@+id/btnWatchM" />
+
+            <ImageView
+                android:id="@+id/btnMahvazaM"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnScarfM"
+                app:layout_constraintEnd_toEndOf="@+id/btnHezam"
+                app:layout_constraintStart_toEndOf="@+id/btnScarfM"
+                app:layout_constraintTop_toTopOf="@+id/btnScarfM" />
+
+            <ImageView
+                android:id="@+id/btnSunClassesM"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnOtherM"
+                app:layout_constraintEnd_toEndOf="@+id/btnMahvazaM"
+                app:layout_constraintStart_toEndOf="@+id/btnOtherM"
+                app:layout_constraintTop_toTopOf="@+id/btnOtherM" />
+
+            <TextView
+                android:id="@+id/textView23"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="حــزام"
+                app:layout_constraintBottom_toTopOf="@+id/btnMahvazaM"
+                app:layout_constraintEnd_toEndOf="@+id/btnHezam"
+                app:layout_constraintStart_toStartOf="@+id/btnHezam"
+                app:layout_constraintTop_toBottomOf="@+id/btnHezam" />
+
+            <TextView
+                android:id="@+id/textView24"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ســـاعة"
+                app:layout_constraintBottom_toBottomOf="@+id/textView23"
+                app:layout_constraintEnd_toEndOf="@+id/btnWatchM"
+                app:layout_constraintStart_toStartOf="@+id/btnWatchM"
+                app:layout_constraintTop_toTopOf="@+id/textView23" />
+
+            <TextView
+                android:id="@+id/textView25"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="محفظة"
+                app:layout_constraintBottom_toTopOf="@+id/btnSunClassesM"
+                app:layout_constraintEnd_toEndOf="@+id/btnMahvazaM"
+                app:layout_constraintStart_toStartOf="@+id/btnMahvazaM"
+                app:layout_constraintTop_toBottomOf="@+id/btnMahvazaM" />
+
+            <TextView
+                android:id="@+id/textView26"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="سكارف"
+                app:layout_constraintBottom_toTopOf="@+id/btnOtherM"
+                app:layout_constraintEnd_toEndOf="@+id/btnScarfM"
+                app:layout_constraintStart_toStartOf="@+id/btnScarfM"
+                app:layout_constraintTop_toBottomOf="@+id/btnScarfM" />
+
+            <TextView
+                android:id="@+id/textView27"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="نظارة"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/btnSunClassesM"
+                app:layout_constraintStart_toStartOf="@+id/btnSunClassesM"
+                app:layout_constraintTop_toBottomOf="@+id/btnSunClassesM" />
+
+        </android.support.constraint.ConstraintLayout>
+    </ScrollView>
+
+</android.support.constraint.ConstraintLayout>

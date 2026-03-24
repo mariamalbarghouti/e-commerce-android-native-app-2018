@@ -1,0 +1,1249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/textDialog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/textDialog"
+        android:textColor="@color/colorPrimary" />
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RadioGroup
+                android:id="@+id/radioGroupCategories"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/كتب"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/كتب" />
+
+                <RadioButton
+                    android:id="@+id/كتتب"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/كتتب" />
+
+                <RadioButton
+                    android:id="@+id/ادب"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ادب" />
+
+                <RadioButton
+                    android:id="@+id/خيال"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/خيال" />
+
+                <RadioButton
+                    android:id="@+id/روايات"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/روايات" />
+
+                <RadioButton
+                    android:id="@+id/كببب"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/كببب" />
+
+                <RadioButton
+                    android:id="@+id/كتبق"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/كتبق" />
+
+                <RadioButton
+                    android:id="@+id/علمية"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/علم" />
+
+                <RadioButton
+                    android:id="@+id/كتباطفال"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/كتباطفال" />
+
+                <RadioButton
+                    android:id="@+id/كتبتاريخ"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/تاريخ" />
+
+                <RadioButton
+                    android:id="@+id/كتبعلمنفس"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/uglkts" />
+
+                <RadioButton
+                    android:id="@+id/فلسفه"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tgsti" />
+
+                <RadioButton
+                    android:id="@+id/معاجم"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/معاجم" />
+
+                <RadioButton
+                    android:id="@+id/طبيخ"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/طبخ" />
+
+                <RadioButton
+                    android:id="@+id/رياضية"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ري" />
+
+
+                <RadioButton
+                    android:id="@+id/اخيخر"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/كتباخ" />
+
+
+                <TextView
+                    android:id="@+id/ميك"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ميك" />
+
+                <RadioButton
+                    android:id="@+id/ميكاب"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ميك" />
+
+                <TextView
+                    android:id="@+id/اكسسوار"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/اكسسوار" />
+
+                <RadioButton
+                    android:id="@+id/نضارة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text= "@string/نضارةن" />
+
+                <RadioButton
+                    android:id="@+id/ساعةي"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text= "@string/ساعهن" />
+
+                <RadioButton
+                    android:id="@+id/محفظةة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text= "@string/محفظه" />
+
+                <RadioButton
+                    android:id="@+id/توك"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text= "@string/توك" />
+
+                <RadioButton
+                    android:id="@+id/حزام"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text= "@string/حزامم" />
+
+                <RadioButton
+                    android:id="@+id/سكارف"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text= "@string/سكارفن" />
+
+                <RadioButton
+                    android:id="@+id/اخ0"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/اكسن" />
+                <TextView
+                    android:id="@+id/اكسسسوار"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/اكسسسوار" />
+
+                <RadioButton
+                    android:id="@+id/حزامز"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text= "@string/حزامر" />
+
+                <RadioButton
+                    android:id="@+id/ساي"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ساعةر" />
+                <RadioButton
+                    android:id="@+id/نض"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ن" />
+
+                <RadioButton
+                    android:id="@+id/مح"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/محفظةر" />
+
+                <RadioButton
+                    android:id="@+id/سكاررف"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text= "@string/سكارفر" />
+
+                <RadioButton
+                    android:id="@+id/اخ9"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/اخررأ" />
+
+                <TextView
+                    android:id="@+id/baag"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/baag" />
+
+                <RadioButton
+                    android:id="@+id/شنطةب"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text= "@string/شنطةب" />
+
+                <RadioButton
+                    android:id="@+id/شنطةظ"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/شنطةظ" />
+
+                <RadioButton
+                    android:id="@+id/شنطةس"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/شنطةس" />
+
+                <TextView
+                    android:id="@+id/clothesMen"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/clothesMen" />
+
+                <RadioButton
+                    android:id="@+id/تيشيرت"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/تيشيرت" />
+
+                <RadioButton
+                    android:id="@+id/قميص"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/قميص" />
+
+                <RadioButton
+                    android:id="@+id/بلوفر0"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/بلوفر0" />
+
+                <RadioButton
+                    android:id="@+id/جاكيت"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/جاكيت" />
+
+                <RadioButton
+                    android:id="@+id/شورت"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/شورت" />
+
+                <RadioButton
+                    android:id="@+id/بنطلون"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/"
+                    android:text="@string/بنطلون" />
+
+                <RadioButton
+                    android:id="@+id/بيجاما"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/بيجاما" />
+
+                <RadioButton
+                    android:id="@+id/بدلة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/بدلة" />
+
+                <RadioButton
+                    android:id="@+id/داخلي"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/داخلي" />
+
+                <RadioButton
+                    android:id="@+id/جذمة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/جذمة" />
+
+                <RadioButton
+                    android:id="@+id/اخار"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ا" />
+
+                <TextView
+                    android:id="@+id/clothBabiesCh"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/clothBabiesCh" />
+
+                <RadioButton
+                    android:id="@+id/تيشيرت2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/تيشيرت2" />
+
+                <RadioButton
+                    android:id="@+id/قميص2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/قميص2" />
+
+                <RadioButton
+                    android:id="@+id/بلوفر1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/بلوفرر" />
+
+                <RadioButton
+                    android:id="@+id/جاكيت2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/جاكيت2" />
+
+                <RadioButton
+                    android:id="@+id/سلوب"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/سل" />
+
+                <RadioButton
+                    android:id="@+id/شورت2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/شورت2" />
+
+                <RadioButton
+                    android:id="@+id/بنطلون2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/بنطلون2" />
+
+                <RadioButton
+                    android:id="@+id/بيجاما2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/بيجاما2" />
+
+                <RadioButton
+                    android:id="@+id/بدلة2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/بدلة2" />
+
+                <RadioButton
+                    android:id="@+id/داخلي2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/داخلي2" />
+
+                <RadioButton
+                    android:id="@+id/جذمة2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/جذمة2" />
+
+                <RadioButton
+                    android:id="@+id/اخا"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/اخا" />
+
+                <TextView
+                    android:id="@+id/نسائي"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/نسائي" />
+
+                <RadioButton
+                    android:id="@+id/بلوزة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/بلوزة" />
+                <RadioButton
+                    android:id="@+id/بلوفرن"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/بلوفرن" />
+                <RadioButton
+                    android:id="@+id/جاكيت1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/جاكيت1" />
+
+                <RadioButton
+                    android:id="@+id/بليزر1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/بليزر1" />
+
+                <RadioButton
+                    android:id="@+id/شورت1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/شورت1" />
+
+                <RadioButton
+                    android:id="@+id/بنطلون1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/بنطلون1" />
+
+                <RadioButton
+                    android:id="@+id/جيبه"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/جيبه" />
+
+                <RadioButton
+                    android:id="@+id/سلوبيتن"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/سلوبيتن" />
+                <RadioButton
+                    android:id="@+id/بيجاما1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/بيجاما1" />
+
+                <RadioButton
+                    android:id="@+id/عبايا"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/عبايا" />
+
+                <RadioButton
+                    android:id="@+id/اسدال"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text= "@string/اسدال" />
+
+                <RadioButton
+                    android:id="@+id/طرحة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/طرح" />
+
+                <RadioButton
+                    android:id="@+id/dress"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/dress" />
+
+                <RadioButton
+                    android:id="@+id/dress1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/dress1" />
+
+                <RadioButton
+                    android:id="@+id/فستان1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/فستان1" />
+
+
+                <RadioButton
+                    android:id="@+id/داخلي1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/داخلي1" />
+
+                <RadioButton
+                    android:id="@+id/جذمة1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/جذمة1" />
+
+                <RadioButton
+                    android:id="@+id/أخو"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ol" />
+
+                <TextView
+                    android:id="@+id/اطفالبنات"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/اطفالبنات"/>
+                <RadioButton
+                    android:id="@+id/بلوزة2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/بلوزة2" />
+
+                <RadioButton
+                    android:id="@+id/جاكيت3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/جاكيت3" />
+
+                <RadioButton
+                    android:id="@+id/شورت5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/شورت5" />
+
+                <RadioButton
+                    android:id="@+id/جيبه2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/جيبه2" />
+
+                <RadioButton
+                    android:id="@+id/بنطلون3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/بنطلون3" />
+
+                <RadioButton
+                    android:id="@+id/فستان2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/فستان2" />
+
+                <RadioButton
+                    android:id="@+id/بيجاما4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/بيجاما4" />
+
+                <RadioButton
+                    android:id="@+id/سلوبيتط"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/سلوبيتط" />
+
+                <RadioButton
+                    android:id="@+id/داخلي3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/داخلي3" />
+
+                <RadioButton
+                    android:id="@+id/جزمة3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/جزمة3" />
+
+                <RadioButton
+                    android:id="@+id/اخب"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ها" />
+
+                <TextView
+                    android:id="@+id/mobilia"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/mobilia" />
+
+                <RadioButton
+                    android:id="@+id/سفرة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/سفرة" />
+
+                <RadioButton
+                    android:id="@+id/صالون"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/صالون" />
+
+                <RadioButton
+                    android:id="@+id/انترية"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/انرية" />
+
+                <RadioButton
+                    android:id="@+id/غرفة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/غرفة" />
+
+                <RadioButton
+                    android:id="@+id/أطفال"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/أطفال" />
+
+                <RadioButton
+                    android:id="@+id/مطابخ"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/مطبخ" />
+
+                <RadioButton
+                    android:id="@+id/اخررر"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/اخررر" />
+
+                <TextView
+                    android:id="@+id/اجهزة"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/اجهزة" />
+
+                <RadioButton
+                    android:id="@+id/غسالة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/غسالة" />
+
+                <RadioButton
+                    android:id="@+id/غساله1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/غساله1" />
+
+                <RadioButton
+                    android:id="@+id/بوتيجاز"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/بوتيجاز" />
+
+                <RadioButton
+                    android:id="@+id/ثلاجة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ثلاجة" />
+
+                <RadioButton
+                    android:id="@+id/ديبفريزر"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ديبفريزر" />
+
+                <RadioButton
+                    android:id="@+id/مكنسة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/مكنسة" />
+
+                <RadioButton
+                    android:id="@+id/مبردة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/مبردة" />
+
+                <RadioButton
+                    android:id="@+id/ميكرويف"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ميكرويف" />
+
+                <RadioButton
+                    android:id="@+id/خلاط"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/خلاط" />
+
+                <RadioButton
+                    android:id="@+id/عجانة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/عجانه" />
+
+                <RadioButton
+                    android:id="@+id/سخان"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/سخان" />
+
+                <RadioButton
+                    android:id="@+id/دفاية"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/دفاية" />
+
+                <RadioButton
+                    android:id="@+id/مروحة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/مروحة" />
+
+                <RadioButton
+                    android:id="@+id/تكييف"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/تكييف" />
+
+                <RadioButton
+                    android:id="@+id/مكواة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/مكواة" />
+
+                <RadioButton
+                    android:id="@+id/تليفزيون"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/تليفزيون" />
+
+                <RadioButton
+                    android:id="@+id/بلاي"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/بلاي" />
+
+                <RadioButton
+                    android:id="@+id/اتاري"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/اتاري"/>
+
+
+                <RadioButton
+                    android:id="@+id/ادوات"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ادوات" />
+
+                <TextView
+                    android:id="@+id/kitchen"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:text="@string/kitchen" />
+
+                <RadioButton
+                    android:id="@+id/حلل"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btnHelal" />
+
+                <RadioButton
+                    android:id="@+id/عصير"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/كوبايات" />
+
+                <RadioButton
+                    android:id="@+id/اطباق"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/أطباق" />
+
+                <RadioButton
+                    android:id="@+id/صيني"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/صيني" />
+
+                <RadioButton
+                    android:id="@+id/صواني"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/صواني" />
+
+                <RadioButton
+                    android:id="@+id/فنجان"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/فنجان" />
+
+                <RadioButton
+                    android:id="@+id/شاي"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/شاي" />
+
+                <RadioButton
+                    android:id="@+id/طاسة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/طاسة" />
+
+                <RadioButton
+                    android:id="@+id/براد"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/براد" />
+
+                <RadioButton
+                    android:id="@+id/كنكة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/كنكة" />
+
+                <RadioButton
+                    android:id="@+id/علب"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ugf" />
+
+                <RadioButton
+                    android:id="@+id/بولات"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/بولات" />
+
+                <RadioButton
+                    android:id="@+id/ادو"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ادو" />
+
+                <RadioButton
+                    android:id="@+id/طقمش"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/طقمش" />
+
+                <RadioButton
+                    android:id="@+id/صوااني"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/صوانيي" />
+                <RadioButton
+                    android:id="@+id/قوالب"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/قب" />
+
+                <RadioButton
+                    android:id="@+id/عشا"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/عشا" />
+                <RadioButton
+                    android:id="@+id/كاس"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/كاس" />
+
+
+                <RadioButton
+                    android:id="@+id/بر"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/بر" />
+
+
+                <RadioButton
+                    android:id="@+id/مج"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/مج" />
+
+                <RadioButton
+                    android:id="@+id/شوك"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/شوك" />
+
+                <RadioButton
+                    android:id="@+id/معالق"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/عالق" />
+
+                <RadioButton
+                    android:id="@+id/سكاكين"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/سك" />
+
+
+                <RadioButton
+                    android:id="@+id/مغرفه"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ادواتا" />
+
+                <RadioButton
+                    android:id="@+id/u"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/بلا" />
+
+                <RadioButton
+                    android:id="@+id/تنظيف"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/تنظيف" />
+                <RadioButton
+                    android:id="@+id/اخر"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/اد" />
+
+                <TextView
+                    android:id="@+id/furniture"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/furniture" />
+
+                <RadioButton
+                    android:id="@+id/فوط"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/فوط" />
+
+                <RadioButton
+                    android:id="@+id/ملايات"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ملايات" />
+
+                <RadioButton
+                    android:id="@+id/لحاف"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/لحاف" />
+
+                <RadioButton
+                    android:id="@+id/سجاد"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/سجاد" />
+
+                <RadioButton
+                    android:id="@+id/مفارش"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/مفارش" />
+
+                <RadioButton
+                    android:id="@+id/ستائر"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ستائر" />
+
+                <RadioButton
+                    android:id="@+id/اخرى2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/اخرى2" />
+
+                <TextView
+                    android:id="@+id/ceramic"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/سيراميك" />
+
+                <RadioButton
+                    android:id="@+id/سيراميك1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/سيراميك" />
+
+                <TextView
+                    android:id="@+id/electronics"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/electronics" />
+
+                <RadioButton
+                    android:id="@+id/فون"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/فون" />
+
+                <RadioButton
+                    android:id="@+id/تابلت"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/تابلت" />
+
+                <RadioButton
+                    android:id="@+id/لابتوب"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/لابتوب" />
+
+                <RadioButton
+                    android:id="@+id/كمبيوتر"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/كمبيوتر" />
+
+                <RadioButton
+                    android:id="@+id/اخرر"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/اخرر" />
+                <TextView
+                    android:id="@+id/العاب"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/العاب" />
+
+                <RadioButton
+                    android:id="@+id/عاب"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/العاب" />
+
+                <TextView
+                    android:id="@+id/vehicals"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/vehicals" />
+
+                <RadioButton
+                    android:id="@+id/سيارات"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/سيارات" />
+
+                <RadioButton
+                    android:id="@+id/موتسيكل"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/موتسيكل" />
+
+                <RadioButton
+                    android:id="@+id/عجل"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/عجل" />
+
+                <RadioButton
+                    android:id="@+id/هوفربورد"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/هوفربورد" />
+
+                <TextView
+                    android:id="@+id/strings"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/strings"/>
+
+                <RadioButton
+                    android:id="@+id/خيط"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/خيوط" />
+
+                <RadioButton
+                    android:id="@+id/قماش"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/قماش" />
+
+                <TextView
+                    android:id="@+id/يدوية"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/يدوية" />
+
+                <RadioButton
+                    android:id="@+id/كروشية"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/كروشية" />
+
+                <RadioButton
+                    android:id="@+id/خرز1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/خرز1" />
+
+                <RadioButton
+                    android:id="@+id/مشغولات"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/مشغولات" />
+
+
+                <TextView
+                    android:id="@+id/هدايا"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/هدايا" />
+
+                <RadioButton
+                    android:id="@+id/هدايا1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/هدايا" />
+
+                <TextView
+                    android:id="@+id/دهب"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/دهب" />
+
+                <RadioButton
+                    android:id="@+id/خاتم"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/خاتم" />
+
+                <RadioButton
+                    android:id="@+id/دبلة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/دبلة" />
+
+                <RadioButton
+                    android:id="@+id/سلسلة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btnSeries" />
+
+                <RadioButton
+                    android:id="@+id/حلق"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/حلق" />
+
+                <RadioButton
+                    android:id="@+id/اسورة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/إسورة" />
+
+                <RadioButton
+                    android:id="@+id/غويشة"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/غوايش" />
+
+                <RadioButton
+                    android:id="@+id/طقم"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/طقم" />
+
+                <RadioButton
+                    android:id="@+id/اخ"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/اخ" />
+
+                <TextView
+                    android:id="@+id/فضة"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/فضة" />
+
+                <RadioButton
+                    android:id="@+id/خاتم6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/خاتمف" />
+
+                <RadioButton
+                    android:id="@+id/سلسلبه"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/سلسبة" />
+
+                <RadioButton
+                    android:id="@+id/اسورةف"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/اسورةف" />
+                <RadioButton
+                    android:id="@+id/حلق1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/حلقف" />
+
+                <RadioButton
+                    android:id="@+id/اخخر"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/اخخر" />
+
+                <TextView
+                    android:id="@+id/مست"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/مستلزمات" />
+
+                <RadioButton
+                    android:id="@+id/مستلزمات"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/مستلزمات" />
+
+                <TextView
+                    android:id="@+id/انتيك"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/انتيكات" />
+
+                <RadioButton
+                    android:id="@+id/انتيكات"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/انتيكات" />
+
+
+            </RadioGroup>
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center">
+
+                <Button
+                    android:id="@+id/btnSaveCategories"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/btn_on_click"
+                    android:textColor="@color/white"
+                    android:layout_marginBottom="10dp"
+                    android:text="@string/btnSaveGovernorate" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

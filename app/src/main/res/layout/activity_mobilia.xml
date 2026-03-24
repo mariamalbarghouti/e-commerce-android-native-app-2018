@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".Mobilia">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0">
+
+        <android.support.constraint.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/btnSofra"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnKitchen"
+                app:layout_constraintEnd_toEndOf="@+id/btnAntra"
+                app:layout_constraintStart_toEndOf="@+id/btnKitchen"
+                app:layout_constraintTop_toTopOf="@+id/btnKitchen" />
+
+            <ImageView
+                android:id="@+id/btnSalon"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginLeft="8dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="32dp"
+                app:layout_constraintBottom_toTopOf="@+id/btnKitchen"
+                app:layout_constraintEnd_toStartOf="@+id/btnAntra"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@+id/btnAntra"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginLeft="32dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnSalon"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/btnSalon"
+                app:layout_constraintTop_toTopOf="@+id/btnSalon" />
+
+            <ImageView
+                android:id="@+id/btnRoom"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/textView107"
+                app:layout_constraintEnd_toStartOf="@+id/btnRoomChildren"
+                app:layout_constraintStart_toStartOf="@+id/btnKitchen"
+                app:layout_constraintTop_toBottomOf="@+id/btnKitchen" />
+
+            <ImageView
+                android:id="@+id/btnRoomChildren"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnRoom"
+                app:layout_constraintEnd_toEndOf="@+id/btnSofra"
+                app:layout_constraintStart_toEndOf="@+id/btnRoom"
+                app:layout_constraintTop_toTopOf="@+id/btnRoom" />
+
+            <ImageView
+                android:id="@+id/btnKitchen"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/btnRoom"
+                app:layout_constraintEnd_toStartOf="@+id/btnSofra"
+                app:layout_constraintStart_toStartOf="@+id/btnSalon"
+                app:layout_constraintTop_toBottomOf="@+id/btnSalon" />
+
+            <ImageView
+                android:id="@+id/btnMoreMobilia"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/btnRoomChildren"
+                app:layout_constraintStart_toStartOf="@+id/btnRoomChildren"
+                app:layout_constraintTop_toBottomOf="@+id/btnRoomChildren" />
+
+            <TextView
+                android:id="@+id/textView107"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginLeft="8dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginStart="8dp"
+                android:text="غرفة نوم كبيرة"
+                app:layout_constraintBottom_toBottomOf="@+id/textView108"
+                app:layout_constraintEnd_toEndOf="@+id/btnRoom"
+                app:layout_constraintStart_toStartOf="@+id/btnRoom"
+                app:layout_constraintTop_toTopOf="@+id/textView108" />
+
+            <TextView
+                android:id="@+id/textView108"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="غرفة نوم أطفال"
+                app:layout_constraintBottom_toTopOf="@+id/btnMoreMobilia"
+                app:layout_constraintEnd_toEndOf="@+id/btnRoomChildren"
+                app:layout_constraintStart_toStartOf="@+id/btnRoomChildren"
+                app:layout_constraintTop_toBottomOf="@+id/btnRoomChildren" />
+
+            <TextView
+                android:id="@+id/textView109"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/صالون"
+                app:layout_constraintBottom_toTopOf="@+id/btnKitchen"
+                app:layout_constraintEnd_toEndOf="@+id/btnSalon"
+                app:layout_constraintStart_toStartOf="@+id/btnSalon"
+                app:layout_constraintTop_toBottomOf="@+id/btnSalon" />
+
+            <TextView
+                android:id="@+id/textView110"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="أنترية"
+                app:layout_constraintBottom_toTopOf="@+id/btnSofra"
+                app:layout_constraintEnd_toEndOf="@+id/btnAntra"
+                app:layout_constraintStart_toStartOf="@+id/btnAntra"
+                app:layout_constraintTop_toBottomOf="@+id/btnAntra" />
+
+            <TextView
+                android:id="@+id/textView111"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/سفرة"
+                app:layout_constraintBottom_toTopOf="@+id/btnRoomChildren"
+                app:layout_constraintEnd_toEndOf="@+id/btnSofra"
+                app:layout_constraintStart_toStartOf="@+id/btnSofra"
+                app:layout_constraintTop_toBottomOf="@+id/btnSofra" />
+
+            <TextView
+                android:id="@+id/textView112"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/مطبخ"
+                app:layout_constraintBottom_toTopOf="@+id/btnRoom"
+                app:layout_constraintEnd_toEndOf="@+id/btnKitchen"
+                app:layout_constraintStart_toStartOf="@+id/btnKitchen"
+                app:layout_constraintTop_toBottomOf="@+id/btnKitchen" />
+        </android.support.constraint.ConstraintLayout>
+    </ScrollView>
+</android.support.constraint.ConstraintLayout>

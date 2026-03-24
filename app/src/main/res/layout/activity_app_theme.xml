@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/theme"
+    tools:context=".AppTheme">
+
+    <Button
+        android:id="@+id/btnSellerFTTheme"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:background="@drawable/btn_on_click"
+        android:text="@string/btnSignUpTheme"
+        android:textColor="@color/white"
+        android:textSize="@dimen/ef_margin_large"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/btnSellerTheme"
+        app:layout_constraintEnd_toEndOf="@+id/btnSellerTheme"
+        app:layout_constraintStart_toStartOf="@+id/btnSellerTheme" />
+
+    <Button
+        android:id="@+id/btnCustomerTheme"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:background="@drawable/btn_on_click"
+        android:text="@string/btnSignInTheme"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/btnSellerFTTheme"
+        app:layout_constraintEnd_toEndOf="@+id/btnSellerFTTheme"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="@+id/btnSellerFTTheme" />
+
+    <Button
+        android:id="@+id/btnSellerTheme"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginLeft="8dp"
+        android:layout_marginRight="8dp"
+        android:layout_marginStart="8dp"
+        android:background="@drawable/btn_on_click"
+        android:text="@string/btnSellerTheme"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+</android.support.constraint.ConstraintLayout>

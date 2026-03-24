@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textColor="@color/colorAccent"
+        android:text="@string/tvChooseGovernorate"/>
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" >
+
+            <RadioGroup
+                android:id="@+id/radioGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+
+                <RadioButton
+                    android:id="@+id/cairo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/cairo" />
+
+                <RadioButton
+                    android:id="@+id/alexandria"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/alexandria" />
+
+                <RadioButton
+                    android:id="@+id/ismailia"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ismailia" />
+
+                <RadioButton
+                    android:id="@+id/aswan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/aswan" />
+
+                <RadioButton
+                    android:id="@+id/asyut"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/"
+                    android:text="@string/asyut" />
+
+                <RadioButton
+                    android:id="@+id/luxor"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/luxor" />
+
+                <RadioButton
+                    android:id="@+id/redSea"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/redSea" />
+
+                <RadioButton
+                    android:id="@+id/beheira"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/beheira" />
+
+                <RadioButton
+                    android:id="@+id/beniSuef"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/beniSuef" />
+
+                <RadioButton
+                    android:id="@+id/portSaid"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/portSaid" />
+
+                <RadioButton
+                    android:id="@+id/southSinai"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/southSinai" />
+
+                <RadioButton
+                    android:id="@+id/giza"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/giza" />
+
+                <RadioButton
+                    android:id="@+id/dakahlia"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/dakahlia" />
+
+                <RadioButton
+                    android:id="@+id/damietta"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/damietta" />
+
+                <RadioButton
+                    android:id="@+id/Sohag"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/Sohag" />
+
+                <RadioButton
+                    android:id="@+id/suez"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/suez" />
+
+                <RadioButton
+                    android:id="@+id/sharqia"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/sharqia" />
+
+                <RadioButton
+                    android:id="@+id/gharbia"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/gharbia" />
+
+                <RadioButton
+                    android:id="@+id/faiyum"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/faiyum" />
+
+
+                <RadioButton
+                    android:id="@+id/qalyubia"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/qalyubia" />
+
+
+                <RadioButton
+                    android:id="@+id/qena"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/qena" />
+
+                <RadioButton
+                    android:id="@+id/kafrElSheikh"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/kafrElSheikh" />
+
+                <RadioButton
+                    android:id="@+id/northSinai"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/northSinai" />
+
+                <RadioButton
+                    android:id="@+id/matruh"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/matruh" />
+
+                <RadioButton
+                    android:id="@+id/monufia"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/monufia" />
+
+                <RadioButton
+                    android:id="@+id/minya"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/minya" />
+
+                <RadioButton
+                    android:id="@+id/newValley"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/newValley" />
+
+
+            </RadioGroup>
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center">
+
+                <Button
+                    android:id="@+id/btnSaveGovernorate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/btn_on_click"
+                    android:textColor="@color/white"
+                    android:layout_marginBottom="10dp"
+                    android:text="@string/btnSaveGovernorate" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

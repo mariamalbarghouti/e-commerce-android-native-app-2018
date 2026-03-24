@@ -1,0 +1,620 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="@color/white"
+    tools:layout_editor_absoluteY="81dp">
+
+    <de.hdodenhof.circleimageview.CircleImageView
+        android:id="@+id/sellerAccount"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@+id/tvChooseGovernoate"
+        app:layout_constraintEnd_toStartOf="@+id/btnAddPost"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvChooseGovernoate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="8dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="23dp"
+        android:gravity="center"
+        android:text="اضغــط لإختيار محـــافظة"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@+id/btnSittings"
+        app:layout_constraintEnd_toStartOf="@+id/btnSittings"
+        app:layout_constraintHorizontal_bias="0.47"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnAddPost" />
+
+    <ScrollView
+        android:id="@+id/scrollView3"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvChooseGovernoate">
+
+        <android.support.constraint.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/books"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginLeft="32dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/makeup"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/makeup"
+                app:layout_constraintTop_toTopOf="@+id/makeup" />
+
+            <ImageView
+                android:id="@+id/makeup"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginLeft="8dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="32dp"
+                app:layout_constraintBottom_toTopOf="@+id/btnAccessories"
+                app:layout_constraintEnd_toStartOf="@+id/books"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@+id/clothes"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnAccessories"
+                app:layout_constraintEnd_toEndOf="@+id/books"
+                app:layout_constraintStart_toEndOf="@+id/btnAccessories"
+                app:layout_constraintTop_toTopOf="@+id/btnAccessories" />
+
+            <ImageView
+                android:id="@+id/vehicles"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/gift"
+                app:layout_constraintEnd_toStartOf="@+id/ceramic"
+                app:layout_constraintStart_toStartOf="@+id/golden"
+                app:layout_constraintTop_toBottomOf="@+id/golden" />
+
+            <ImageView
+                android:id="@+id/electricalMachines"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/electronics"
+                app:layout_constraintEnd_toEndOf="@+id/kitchen"
+                app:layout_constraintStart_toEndOf="@+id/electronics"
+                app:layout_constraintTop_toTopOf="@+id/electronics" />
+
+            <ImageView
+                android:id="@+id/kitchen"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/furniture"
+                app:layout_constraintEnd_toEndOf="@+id/mobilia"
+                app:layout_constraintStart_toEndOf="@+id/furniture"
+                app:layout_constraintTop_toTopOf="@+id/furniture" />
+
+            <ImageView
+                android:id="@+id/furniture"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/electronics"
+                app:layout_constraintEnd_toStartOf="@+id/kitchen"
+                app:layout_constraintStart_toStartOf="@+id/btnAntique"
+                app:layout_constraintTop_toBottomOf="@+id/btnAntique" />
+
+            <ImageView
+                android:id="@+id/mobilia"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnAntique"
+                app:layout_constraintEnd_toEndOf="@+id/clothes"
+                app:layout_constraintStart_toEndOf="@+id/btnAntique"
+                app:layout_constraintTop_toTopOf="@+id/btnAntique" />
+
+            <ImageView
+                android:id="@+id/ceramic"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/vehicles"
+                app:layout_constraintEnd_toEndOf="@+id/selver"
+                app:layout_constraintStart_toEndOf="@+id/vehicles"
+                app:layout_constraintTop_toTopOf="@+id/vehicles" />
+
+            <ImageView
+                android:id="@+id/electronics"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/golden"
+                app:layout_constraintEnd_toStartOf="@+id/electricalMachines"
+                app:layout_constraintStart_toStartOf="@+id/furniture"
+                app:layout_constraintTop_toBottomOf="@+id/furniture" />
+
+            <ImageView
+                android:id="@+id/strings"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/cloth"
+                app:layout_constraintEnd_toEndOf="@+id/btnBabies"
+                app:layout_constraintStart_toEndOf="@+id/cloth"
+                app:layout_constraintTop_toTopOf="@+id/cloth" />
+
+            <ImageView
+                android:id="@+id/cloth"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/strings"
+                app:layout_constraintStart_toStartOf="@+id/handMade"
+                app:layout_constraintTop_toBottomOf="@+id/handMade" />
+
+            <ImageView
+                android:id="@+id/handMade"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/cloth"
+                app:layout_constraintEnd_toStartOf="@+id/btnBabies"
+                app:layout_constraintStart_toStartOf="@+id/gift"
+                app:layout_constraintTop_toBottomOf="@+id/gift" />
+
+            <ImageView
+                android:id="@+id/golden"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/vehicles"
+                app:layout_constraintEnd_toStartOf="@+id/selver"
+                app:layout_constraintStart_toStartOf="@+id/electronics"
+                app:layout_constraintTop_toBottomOf="@+id/electronics" />
+
+            <ImageView
+                android:id="@+id/selver"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/golden"
+                app:layout_constraintEnd_toEndOf="@+id/electricalMachines"
+                app:layout_constraintStart_toEndOf="@+id/golden"
+                app:layout_constraintTop_toTopOf="@+id/golden" />
+
+            <ImageView
+                android:id="@+id/btnBabies"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/handMade"
+                app:layout_constraintEnd_toEndOf="@+id/games"
+                app:layout_constraintStart_toEndOf="@+id/handMade"
+                app:layout_constraintTop_toTopOf="@+id/handMade" />
+
+            <ImageView
+                android:id="@+id/btnAntique"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/furniture"
+                app:layout_constraintEnd_toStartOf="@+id/mobilia"
+                app:layout_constraintStart_toStartOf="@+id/btnAccessories"
+                app:layout_constraintTop_toBottomOf="@+id/btnAccessories" />
+
+            <ImageView
+                android:id="@+id/btnAccessories"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/btnAntique"
+                app:layout_constraintEnd_toStartOf="@+id/clothes"
+                app:layout_constraintStart_toStartOf="@+id/makeup"
+                app:layout_constraintTop_toBottomOf="@+id/makeup" />
+
+            <ImageView
+                android:id="@+id/games"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/gift"
+                app:layout_constraintEnd_toEndOf="@+id/electricalMachines"
+                app:layout_constraintStart_toEndOf="@+id/gift"
+                app:layout_constraintTop_toTopOf="@+id/gift" />
+
+            <ImageView
+                android:id="@+id/gift"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/handMade"
+                app:layout_constraintEnd_toStartOf="@+id/games"
+                app:layout_constraintStart_toStartOf="@+id/vehicles"
+                app:layout_constraintTop_toBottomOf="@+id/vehicles" />
+
+            <TextView
+                android:id="@+id/textView3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/baloo_chettan"
+                android:text="@string/كتب"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBottom_toTopOf="@+id/clothes"
+                app:layout_constraintEnd_toEndOf="@+id/books"
+                app:layout_constraintStart_toStartOf="@+id/books"
+                app:layout_constraintTop_toBottomOf="@+id/books" />
+
+            <TextView
+                android:id="@+id/textView4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/baloo_chettan"
+                android:text="@string/ميك"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBottom_toBottomOf="@+id/textView3"
+                app:layout_constraintEnd_toEndOf="@+id/makeup"
+                app:layout_constraintStart_toStartOf="@+id/makeup"
+                app:layout_constraintTop_toTopOf="@+id/textView3" />
+
+            <TextView
+                android:id="@+id/textView5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/baloo_chettan"
+                android:text="@string/م"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBottom_toTopOf="@+id/mobilia"
+                app:layout_constraintEnd_toEndOf="@+id/clothes"
+                app:layout_constraintStart_toStartOf="@+id/clothes"
+                app:layout_constraintTop_toBottomOf="@+id/clothes" />
+
+            <TextView
+                android:id="@+id/textView6"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/baloo_chettan"
+                android:text="@string/mobilia"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBottom_toTopOf="@+id/kitchen"
+                app:layout_constraintEnd_toEndOf="@+id/mobilia"
+                app:layout_constraintStart_toStartOf="@+id/mobilia"
+                app:layout_constraintTop_toBottomOf="@+id/mobilia" />
+
+            <TextView
+                android:id="@+id/textView7"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/baloo_chettan"
+                android:text="@string/انتيكات"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBottom_toTopOf="@+id/furniture"
+                app:layout_constraintEnd_toEndOf="@+id/btnAntique"
+                app:layout_constraintStart_toStartOf="@+id/btnAntique"
+                app:layout_constraintTop_toBottomOf="@+id/btnAntique" />
+
+            <TextView
+                android:id="@+id/textView8"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/baloo_chettan"
+                android:text="@string/kitchen"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBottom_toTopOf="@+id/electricalMachines"
+                app:layout_constraintEnd_toEndOf="@+id/kitchen"
+                app:layout_constraintStart_toStartOf="@+id/kitchen"
+                app:layout_constraintTop_toBottomOf="@+id/kitchen" />
+
+            <TextView
+                android:id="@+id/textView9"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/baloo_chettan"
+                android:text="@string/furniture"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBottom_toTopOf="@+id/electronics"
+                app:layout_constraintEnd_toEndOf="@+id/furniture"
+                app:layout_constraintStart_toStartOf="@+id/furniture"
+                app:layout_constraintTop_toBottomOf="@+id/furniture" />
+
+            <TextView
+                android:id="@+id/textView10"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/baloo_chettan"
+                android:text="@string/اجهزة"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBottom_toTopOf="@+id/selver"
+                app:layout_constraintEnd_toEndOf="@+id/electricalMachines"
+                app:layout_constraintStart_toStartOf="@+id/electricalMachines"
+                app:layout_constraintTop_toBottomOf="@+id/electricalMachines" />
+
+            <TextView
+                android:id="@+id/textView11"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/baloo_chettan"
+                android:text="@string/electronics"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBottom_toTopOf="@+id/golden"
+                app:layout_constraintEnd_toEndOf="@+id/electronics"
+                app:layout_constraintStart_toStartOf="@+id/electronics"
+                app:layout_constraintTop_toBottomOf="@+id/electronics" />
+
+            <TextView
+                android:id="@+id/textView12"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/baloo_chettan"
+                android:text="@string/فضة"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBottom_toTopOf="@+id/ceramic"
+                app:layout_constraintEnd_toEndOf="@+id/selver"
+                app:layout_constraintStart_toStartOf="@+id/selver"
+                app:layout_constraintTop_toBottomOf="@+id/selver" />
+
+            <TextView
+                android:id="@+id/textView13"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/baloo_chettan"
+                android:text="@string/دهب"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBottom_toTopOf="@+id/vehicles"
+                app:layout_constraintEnd_toEndOf="@+id/golden"
+                app:layout_constraintStart_toStartOf="@+id/golden"
+                app:layout_constraintTop_toBottomOf="@+id/golden" />
+
+            <TextView
+                android:id="@+id/textView14"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/baloo_chettan"
+                android:text="@string/سيراميك"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBottom_toTopOf="@+id/games"
+                app:layout_constraintEnd_toEndOf="@+id/ceramic"
+                app:layout_constraintStart_toStartOf="@+id/ceramic"
+                app:layout_constraintTop_toBottomOf="@+id/ceramic" />
+
+            <TextView
+                android:id="@+id/textView15"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/baloo_chettan"
+                android:text="@string/vehicals"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBottom_toTopOf="@+id/gift"
+                app:layout_constraintEnd_toEndOf="@+id/vehicles"
+                app:layout_constraintStart_toStartOf="@+id/vehicles"
+                app:layout_constraintTop_toBottomOf="@+id/vehicles" />
+
+            <TextView
+                android:id="@+id/textView16"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/baloo_chettan"
+                android:text="@string/العاب"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBottom_toTopOf="@+id/btnBabies"
+                app:layout_constraintEnd_toEndOf="@+id/games"
+                app:layout_constraintStart_toStartOf="@+id/games"
+                app:layout_constraintTop_toBottomOf="@+id/games" />
+
+            <TextView
+                android:id="@+id/textView17"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/baloo_chettan"
+                android:text="@string/هدايا"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBottom_toTopOf="@+id/handMade"
+                app:layout_constraintEnd_toEndOf="@+id/gift"
+                app:layout_constraintStart_toStartOf="@+id/gift"
+                app:layout_constraintTop_toBottomOf="@+id/gift" />
+
+            <TextView
+                android:id="@+id/textView18"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/baloo_chettan"
+                android:text="@string/يدوية"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBottom_toTopOf="@+id/cloth"
+                app:layout_constraintEnd_toEndOf="@+id/handMade"
+                app:layout_constraintStart_toStartOf="@+id/handMade"
+                app:layout_constraintTop_toBottomOf="@+id/handMade" />
+
+            <TextView
+                android:id="@+id/textView19"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/baloo_chettan"
+                android:text="@string/مستلزمات"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBottom_toTopOf="@+id/strings"
+                app:layout_constraintEnd_toEndOf="@+id/btnBabies"
+                app:layout_constraintStart_toStartOf="@+id/btnBabies"
+                app:layout_constraintTop_toBottomOf="@+id/btnBabies" />
+
+            <TextView
+                android:id="@+id/textView20"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/baloo_chettan"
+                android:text="@string/خيوط"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/strings"
+                app:layout_constraintStart_toStartOf="@+id/strings"
+                app:layout_constraintTop_toBottomOf="@+id/strings" />
+
+            <TextView
+                android:id="@+id/textView21"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/baloo_chettan"
+                android:text="@string/قماش"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/cloth"
+                app:layout_constraintStart_toStartOf="@+id/cloth"
+                app:layout_constraintTop_toBottomOf="@+id/cloth" />
+
+            <TextView
+                android:id="@+id/textView22"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/baloo_chettan"
+                android:text="@string/اكس"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBottom_toTopOf="@+id/btnAntique"
+                app:layout_constraintEnd_toEndOf="@+id/btnAccessories"
+                app:layout_constraintStart_toStartOf="@+id/btnAccessories"
+                app:layout_constraintTop_toBottomOf="@+id/btnAccessories" />
+
+        </android.support.constraint.ConstraintLayout>
+    </ScrollView>
+
+    <ImageView
+        android:id="@+id/btnAddPost"
+        android:layout_width="104dp"
+        android:layout_height="110dp"
+        android:background="@drawable/camera"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@+id/sellerAccount"
+        app:layout_constraintEnd_toStartOf="@+id/btnSittings"
+        app:layout_constraintStart_toEndOf="@+id/sellerAccount"
+        app:layout_constraintTop_toTopOf="@+id/btnSittings" />
+
+    <ImageView
+        android:id="@+id/btnSittings"
+        android:layout_width="50dp"
+        android:layout_height="67dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginRight="8dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/lines"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@+id/scrollView3"
+        app:layout_constraintEnd_toEndOf="@+id/scrollView3"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginLeft="8dp"
+        android:layout_marginRight="8dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/scrollView3"
+        app:layout_constraintStart_toStartOf="@+id/scrollView3"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0"
+        tools:visibility="visible" />
+
+</android.support.constraint.ConstraintLayout>

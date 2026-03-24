@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    tools:context=".More">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.51"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0">
+
+        <android.support.constraint.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvPriceMore"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginLeft="16dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="16dp"
+                android:gravity="end"
+                app:layout_constraintBottom_toTopOf="@+id/tvBrandMore"
+                app:layout_constraintEnd_toStartOf="@+id/tvCastMoreTv"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tvGovernorateMore" />
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/profilePhoto"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginLeft="32dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginStart="32dp"
+                android:layout_marginTop="400dp"
+                app:layout_constraintEnd_toStartOf="@+id/tvUserNameMore"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:ignore="MissingConstraints" />
+
+            <TextView
+                android:id="@+id/tvCastMoreTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tvCastMoreTv"
+                app:layout_constraintBottom_toBottomOf="@+id/tvPriceMore"
+                app:layout_constraintEnd_toEndOf="@+id/tvGovernorateMoreTv"
+                app:layout_constraintStart_toEndOf="@+id/tvPriceMore"
+                app:layout_constraintTop_toTopOf="@+id/tvPriceMore" />
+
+            <TextView
+                android:id="@+id/tvDetailsMoreTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tvDetailsMoreTv"
+                app:layout_constraintBottom_toBottomOf="@+id/tvDetailsMore"
+                app:layout_constraintEnd_toEndOf="@+id/tvBrandMoreTv"
+                app:layout_constraintStart_toEndOf="@+id/tvDetailsMore"
+                app:layout_constraintTop_toTopOf="@+id/tvDetailsMore" />
+
+            <TextView
+                android:id="@+id/tvDetailsMore"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginLeft="16dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/tvPhoneMoreTv"
+                app:layout_constraintEnd_toStartOf="@+id/tvDetailsMoreTv"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tvBrandMore" />
+
+            <TextView
+                android:id="@+id/tvBrandMoreTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tvBrandMoreTv"
+                app:layout_constraintBottom_toBottomOf="@+id/tvBrandMore"
+                app:layout_constraintEnd_toEndOf="@+id/tvCastMoreTv"
+                app:layout_constraintStart_toEndOf="@+id/tvBrandMore"
+                app:layout_constraintTop_toTopOf="@+id/tvBrandMore" />
+
+            <TextView
+                android:id="@+id/tvBrandMore"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginLeft="16dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="16dp"
+                android:textIsSelectable="true"
+                app:layout_constraintBottom_toTopOf="@+id/tvDetailsMore"
+                app:layout_constraintEnd_toStartOf="@+id/tvBrandMoreTv"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tvPriceMore" />
+
+            <TextView
+                android:id="@+id/tvLocationMoretv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tvLocationMoretv"
+                app:layout_constraintBottom_toBottomOf="@+id/tvLocationMore"
+                app:layout_constraintEnd_toEndOf="@+id/tvPhoneMoreTv"
+                app:layout_constraintStart_toEndOf="@+id/tvLocationMore"
+                app:layout_constraintTop_toTopOf="@+id/tvLocationMore" />
+
+            <TextView
+                android:id="@+id/tvLocationMore"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginLeft="16dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/btnClose"
+                app:layout_constraintEnd_toStartOf="@+id/tvLocationMoretv"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tvPhoneMoreTv" />
+
+            <TextView
+                android:id="@+id/tvPhoneMore"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginLeft="16dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="16dp"
+                android:gravity="end"
+                android:textIsSelectable="true"
+                app:layout_constraintBottom_toTopOf="@+id/tvLocationMore"
+                app:layout_constraintEnd_toStartOf="@+id/tvPhoneMoreTv"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tvDetailsMore" />
+
+            <TextView
+                android:id="@+id/tvPhoneMoreTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tvPhoneMoreTv"
+                app:layout_constraintBottom_toBottomOf="@+id/tvPhoneMore"
+                app:layout_constraintEnd_toEndOf="@+id/tvDetailsMoreTv"
+                app:layout_constraintStart_toEndOf="@+id/tvPhoneMore"
+                app:layout_constraintTop_toTopOf="@+id/tvPhoneMore" />
+
+            <com.smarteist.autoimageslider.SliderLayout
+                android:id="@+id/sliderPhotos"
+                android:layout_width="0dp"
+                android:layout_height="350dp"
+                android:layout_marginBottom="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginLeft="8dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                app:layout_constraintBottom_toTopOf="@+id/profilePhoto"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvUserNameMore"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="32dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                app:layout_constraintBottom_toTopOf="@+id/tvGategoryMore"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/profilePhoto"
+                app:layout_constraintTop_toTopOf="@+id/profilePhoto" />
+
+            <TextView
+                android:id="@+id/tvGategory"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginRight="8dp"
+                android:text="@string/tvGategory"
+                app:layout_constraintBottom_toBottomOf="@+id/tvGategoryMore"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/tvGategoryMore"
+                app:layout_constraintTop_toTopOf="@+id/tvGategoryMore" />
+
+            <TextView
+                android:id="@+id/tvGategoryMore"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginLeft="16dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/tvGovernorateMore"
+                app:layout_constraintEnd_toStartOf="@+id/tvGategory"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/profilePhoto" />
+
+            <TextView
+                android:id="@+id/tvGovernorateMoreTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="8dp"
+                android:layout_marginStart="8dp"
+                android:text="@string/tvGovernorateMoreTv"
+                app:layout_constraintBottom_toBottomOf="@+id/tvGovernorateMore"
+                app:layout_constraintEnd_toEndOf="@+id/tvGategory"
+                app:layout_constraintStart_toEndOf="@+id/tvGovernorateMore"
+                app:layout_constraintTop_toTopOf="@+id/tvGovernorateMore" />
+
+            <TextView
+                android:id="@+id/tvGovernorateMore"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginLeft="8dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/tvPriceMore"
+                app:layout_constraintEnd_toStartOf="@+id/tvGovernorateMoreTv"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tvGategoryMore" />
+
+            <Button
+                android:id="@+id/btnClose"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="32dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginLeft="8dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/btn_on_click"
+                android:text="@string/الغاء"
+                android:textColor="@color/white"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/tvLocationMoretv"
+                app:layout_constraintStart_toStartOf="@+id/tvLocationMore"
+                app:layout_constraintTop_toBottomOf="@+id/tvLocationMore" />
+
+        </android.support.constraint.ConstraintLayout>
+    </ScrollView>
+
+</android.support.constraint.ConstraintLayout>

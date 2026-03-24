@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    tools:context=".Furniture">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <android.support.constraint.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/btnFoat"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnMafaresh"
+                app:layout_constraintEnd_toEndOf="@+id/btnCarpet"
+                app:layout_constraintStart_toEndOf="@+id/btnMafaresh"
+                app:layout_constraintTop_toTopOf="@+id/btnMafaresh" />
+
+            <ImageView
+                android:id="@+id/btnSheetBed"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginLeft="8dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="32dp"
+                app:layout_constraintBottom_toTopOf="@+id/btnMafaresh"
+                app:layout_constraintEnd_toStartOf="@+id/btnCarpet"
+                app:layout_constraintHorizontal_chainStyle="spread_inside"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@+id/btnCarpet"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginLeft="32dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnSheetBed"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/btnSheetBed"
+                app:layout_constraintTop_toTopOf="@+id/btnSheetBed" />
+
+            <ImageView
+                android:id="@+id/btnMafaresh"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/btnBlanket"
+                app:layout_constraintEnd_toStartOf="@+id/btnFoat"
+                app:layout_constraintStart_toStartOf="@+id/btnSheetBed"
+                app:layout_constraintTop_toBottomOf="@+id/btnSheetBed" />
+
+            <ImageView
+                android:id="@+id/btnSetar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnBlanket"
+                app:layout_constraintEnd_toEndOf="@+id/btnFoat"
+                app:layout_constraintStart_toEndOf="@+id/btnBlanket"
+                app:layout_constraintTop_toTopOf="@+id/btnBlanket" />
+
+            <ImageView
+                android:id="@+id/btnBlanket"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/textView113"
+                app:layout_constraintEnd_toStartOf="@+id/btnSetar"
+                app:layout_constraintStart_toStartOf="@+id/btnMafaresh"
+                app:layout_constraintTop_toBottomOf="@+id/btnMafaresh" />
+
+            <ImageView
+                android:id="@+id/btnMoreCategories"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/btnSetar"
+                app:layout_constraintHorizontal_bias="0.6"
+                app:layout_constraintStart_toStartOf="@+id/btnSetar"
+                app:layout_constraintTop_toBottomOf="@+id/btnSetar" />
+
+            <TextView
+                android:id="@+id/textView113"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/لحاف"
+                app:layout_constraintBottom_toBottomOf="@+id/textView114"
+                app:layout_constraintEnd_toEndOf="@+id/btnBlanket"
+                app:layout_constraintStart_toStartOf="@+id/btnBlanket"
+                app:layout_constraintTop_toTopOf="@+id/textView114" />
+
+            <TextView
+                android:id="@+id/textView114"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="سيتار"
+                app:layout_constraintBottom_toTopOf="@+id/btnMoreCategories"
+                app:layout_constraintEnd_toEndOf="@+id/btnSetar"
+                app:layout_constraintStart_toStartOf="@+id/btnSetar"
+                app:layout_constraintTop_toBottomOf="@+id/btnSetar" />
+
+            <TextView
+                android:id="@+id/textView115"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/مفارش"
+                app:layout_constraintBottom_toTopOf="@+id/btnBlanket"
+                app:layout_constraintEnd_toEndOf="@+id/btnMafaresh"
+                app:layout_constraintStart_toStartOf="@+id/btnMafaresh"
+                app:layout_constraintTop_toBottomOf="@+id/btnMafaresh" />
+
+            <TextView
+                android:id="@+id/textView116"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/فوط"
+                app:layout_constraintBottom_toTopOf="@+id/btnSetar"
+                app:layout_constraintEnd_toEndOf="@+id/btnFoat"
+                app:layout_constraintStart_toStartOf="@+id/btnFoat"
+                app:layout_constraintTop_toBottomOf="@+id/btnFoat" />
+
+            <TextView
+                android:id="@+id/textView117"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="ملاية سرير"
+                app:layout_constraintBottom_toTopOf="@+id/btnMafaresh"
+                app:layout_constraintEnd_toEndOf="@+id/btnSheetBed"
+                app:layout_constraintStart_toStartOf="@+id/btnSheetBed"
+                app:layout_constraintTop_toBottomOf="@+id/btnSheetBed" />
+
+            <TextView
+                android:id="@+id/textView118"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/سجاد"
+                app:layout_constraintBottom_toTopOf="@+id/btnFoat"
+                app:layout_constraintEnd_toEndOf="@+id/btnCarpet"
+                app:layout_constraintStart_toStartOf="@+id/btnCarpet"
+                app:layout_constraintTop_toBottomOf="@+id/btnCarpet" />
+        </android.support.constraint.ConstraintLayout>
+    </ScrollView>
+
+</android.support.constraint.ConstraintLayout>

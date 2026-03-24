@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".BoyClothes">
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0">
+
+        <android.support.constraint.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/btnBoyTShirt"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginLeft="32dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnBoyShirt"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/btnBoyShirt"
+                app:layout_constraintTop_toTopOf="@+id/btnBoyShirt" />
+
+            <ImageView
+                android:id="@+id/btnBoyShirt"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginLeft="8dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="32dp"
+                app:layout_constraintBottom_toTopOf="@+id/btnBoyJacket"
+                app:layout_constraintEnd_toStartOf="@+id/btnBoyTShirt"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@+id/btnBoyJeans"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnBoyBeJama"
+                app:layout_constraintEnd_toEndOf="@+id/btnSlobBoy"
+                app:layout_constraintStart_toEndOf="@+id/btnBoyBeJama"
+                app:layout_constraintTop_toTopOf="@+id/btnBoyBeJama" />
+
+            <ImageView
+                android:id="@+id/btnSlobBoy"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnBoyShort"
+                app:layout_constraintEnd_toEndOf="@+id/btnBoyBlover"
+                app:layout_constraintStart_toEndOf="@+id/btnBoyShort"
+                app:layout_constraintTop_toTopOf="@+id/btnBoyShort" />
+
+            <ImageView
+                android:id="@+id/btnBoyBeJama"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/btnBoyShoes"
+                app:layout_constraintEnd_toStartOf="@+id/btnBoyJeans"
+                app:layout_constraintStart_toStartOf="@+id/btnBoyShort"
+                app:layout_constraintTop_toBottomOf="@+id/btnBoyShort" />
+
+            <ImageView
+                android:id="@+id/btnBoySuit"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnBoyShoes"
+                app:layout_constraintEnd_toEndOf="@+id/btnBoyJeans"
+                app:layout_constraintStart_toEndOf="@+id/btnBoyShoes"
+                app:layout_constraintTop_toTopOf="@+id/btnBoyShoes" />
+
+            <ImageView
+                android:id="@+id/btnBoyIneer"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnOtherB"
+                app:layout_constraintEnd_toEndOf="@+id/btnBoySuit"
+                app:layout_constraintStart_toEndOf="@+id/btnOtherB"
+                app:layout_constraintTop_toTopOf="@+id/btnOtherB" />
+
+
+            <ImageView
+                android:id="@+id/btnBoyShoes"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/btnOtherB"
+                app:layout_constraintEnd_toStartOf="@+id/btnBoySuit"
+                app:layout_constraintStart_toStartOf="@+id/btnBoyBeJama"
+                app:layout_constraintTop_toBottomOf="@+id/btnBoyBeJama" />
+
+            <ImageView
+                android:id="@+id/btnBoyJacket"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/btnBoyShort"
+                app:layout_constraintEnd_toStartOf="@+id/btnBoyBlover"
+                app:layout_constraintStart_toStartOf="@+id/btnBoyShirt"
+                app:layout_constraintTop_toBottomOf="@+id/btnBoyShirt" />
+
+            <ImageView
+                android:id="@+id/btnBoyBlover"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnBoyJacket"
+                app:layout_constraintEnd_toEndOf="@+id/btnBoyTShirt"
+                app:layout_constraintStart_toEndOf="@+id/btnBoyJacket"
+                app:layout_constraintTop_toTopOf="@+id/btnBoyJacket" />
+
+            <ImageView
+                android:id="@+id/btnBoyShort"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/btnBoyBeJama"
+                app:layout_constraintEnd_toStartOf="@+id/btnSlobBoy"
+                app:layout_constraintStart_toStartOf="@+id/btnBoyJacket"
+                app:layout_constraintTop_toBottomOf="@+id/btnBoyJacket" />
+
+            <ImageView
+                android:id="@+id/btnOtherB"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="32dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/btnBoyIneer"
+                app:layout_constraintStart_toStartOf="@+id/btnBoyShoes"
+                app:layout_constraintTop_toBottomOf="@+id/btnBoyShoes" />
+
+            <TextView
+                android:id="@+id/textView86"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="ملابس داخلية"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/btnBoyIneer"
+                app:layout_constraintStart_toStartOf="@+id/btnBoyIneer"
+                app:layout_constraintTop_toBottomOf="@+id/btnBoyIneer" />
+
+            <TextView
+                android:id="@+id/textView87"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="بدلة"
+                app:layout_constraintBottom_toTopOf="@+id/btnBoyIneer"
+                app:layout_constraintEnd_toEndOf="@+id/btnBoySuit"
+                app:layout_constraintStart_toStartOf="@+id/btnBoySuit"
+                app:layout_constraintTop_toBottomOf="@+id/btnBoySuit" />
+
+            <TextView
+                android:id="@+id/textView88"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="جذمة"
+                app:layout_constraintBottom_toTopOf="@+id/btnOtherB"
+                app:layout_constraintEnd_toEndOf="@+id/btnBoyShoes"
+                app:layout_constraintStart_toStartOf="@+id/btnBoyShoes"
+                app:layout_constraintTop_toBottomOf="@+id/btnBoyShoes" />
+
+            <TextView
+                android:id="@+id/textView89"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="بيجاما"
+                app:layout_constraintBottom_toTopOf="@+id/btnBoyShoes"
+                app:layout_constraintEnd_toEndOf="@+id/btnBoyBeJama"
+                app:layout_constraintStart_toStartOf="@+id/btnBoyBeJama"
+                app:layout_constraintTop_toBottomOf="@+id/btnBoyBeJama" />
+
+            <TextView
+                android:id="@+id/textView90"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="بنطلون"
+                app:layout_constraintBottom_toTopOf="@+id/btnBoySuit"
+                app:layout_constraintEnd_toEndOf="@+id/btnBoyJeans"
+                app:layout_constraintStart_toStartOf="@+id/btnBoyJeans"
+                app:layout_constraintTop_toBottomOf="@+id/btnBoyJeans" />
+
+            <TextView
+                android:id="@+id/textView91"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginLeft="8dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:text="شورت"
+                app:layout_constraintBottom_toTopOf="@+id/btnBoyBeJama"
+                app:layout_constraintEnd_toEndOf="@+id/btnBoyShort"
+                app:layout_constraintStart_toStartOf="@+id/btnBoyShort"
+                app:layout_constraintTop_toBottomOf="@+id/btnBoyShort" />
+
+            <TextView
+                android:id="@+id/textView92"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="سلوبيت"
+                app:layout_constraintBottom_toTopOf="@+id/btnBoyJeans"
+                app:layout_constraintEnd_toEndOf="@+id/btnSlobBoy"
+                app:layout_constraintStart_toStartOf="@+id/btnSlobBoy"
+                app:layout_constraintTop_toBottomOf="@+id/btnSlobBoy" />
+
+            <TextView
+                android:id="@+id/textView93"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="جاكيت"
+                app:layout_constraintBottom_toTopOf="@+id/btnBoyShort"
+                app:layout_constraintEnd_toEndOf="@+id/btnBoyJacket"
+                app:layout_constraintStart_toStartOf="@+id/btnBoyJacket"
+                app:layout_constraintTop_toBottomOf="@+id/btnBoyJacket" />
+
+            <TextView
+                android:id="@+id/textView94"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="بلوفر"
+                app:layout_constraintBottom_toTopOf="@+id/btnSlobBoy"
+                app:layout_constraintEnd_toEndOf="@+id/btnBoyBlover"
+                app:layout_constraintStart_toStartOf="@+id/btnBoyBlover"
+                app:layout_constraintTop_toBottomOf="@+id/btnBoyBlover" />
+
+            <TextView
+                android:id="@+id/textView95"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="قميص"
+                app:layout_constraintBottom_toTopOf="@+id/btnBoyJacket"
+                app:layout_constraintEnd_toEndOf="@+id/btnBoyShirt"
+                app:layout_constraintStart_toStartOf="@+id/btnBoyShirt"
+                app:layout_constraintTop_toBottomOf="@+id/btnBoyShirt" />
+
+            <TextView
+                android:id="@+id/textView96"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="تيشيرت"
+                app:layout_constraintBottom_toTopOf="@+id/btnBoyBlover"
+                app:layout_constraintEnd_toEndOf="@+id/btnBoyTShirt"
+                app:layout_constraintStart_toStartOf="@+id/btnBoyTShirt"
+                app:layout_constraintTop_toBottomOf="@+id/btnBoyTShirt" />
+        </android.support.constraint.ConstraintLayout>
+    </ScrollView>
+</android.support.constraint.ConstraintLayout>

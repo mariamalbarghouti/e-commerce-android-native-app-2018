@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".Clothes">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0">
+
+        <android.support.constraint.ConstraintLayout
+            android:id="@+id/constraintLayout2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/btnBabyBoy"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnBabyGirls"
+                app:layout_constraintEnd_toEndOf="@+id/btnMenClothes"
+                app:layout_constraintStart_toEndOf="@+id/btnBabyGirls"
+                app:layout_constraintTop_toTopOf="@+id/btnBabyGirls" />
+
+            <ImageView
+                android:id="@+id/btnMenClothes"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginLeft="32dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnWomenClothes"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/btnWomenClothes"
+                app:layout_constraintTop_toTopOf="@+id/btnWomenClothes" />
+
+            <ImageView
+                android:id="@+id/btnBabyGirls"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/btnHandBag"
+                app:layout_constraintEnd_toStartOf="@+id/btnBabyBoy"
+                app:layout_constraintStart_toStartOf="@+id/btnWomenClothes"
+                app:layout_constraintTop_toBottomOf="@+id/btnWomenClothes" />
+
+            <ImageView
+                android:id="@+id/btnWomenClothes"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginLeft="8dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="32dp"
+                app:layout_constraintBottom_toTopOf="@+id/btnBabyGirls"
+                app:layout_constraintEnd_toStartOf="@+id/btnMenClothes"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@+id/btnBackBag"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="32dp"
+                android:layout_marginStart="32dp"
+                app:layout_constraintBottom_toBottomOf="@+id/btnHandBag"
+                app:layout_constraintEnd_toEndOf="@+id/btnBabyBoy"
+                app:layout_constraintStart_toEndOf="@+id/btnHandBag"
+                app:layout_constraintTop_toTopOf="@+id/btnHandBag" />
+
+            <ImageView
+                android:id="@+id/btnHandBag"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/textView38"
+                app:layout_constraintEnd_toStartOf="@+id/btnBackBag"
+                app:layout_constraintStart_toStartOf="@+id/btnBabyGirls"
+                app:layout_constraintTop_toBottomOf="@+id/btnBabyGirls" />
+
+            <ImageView
+                android:id="@+id/btnTravelBag"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                app:layout_constraintBottom_toTopOf="@+id/textView40"
+                app:layout_constraintEnd_toEndOf="@+id/btnBackBag"
+                app:layout_constraintStart_toStartOf="@+id/btnBackBag"
+                app:layout_constraintTop_toTopOf="@+id/textView39" />
+
+            <TextView
+                android:id="@+id/textView34"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="رجــالي"
+                app:layout_constraintBottom_toTopOf="@+id/btnBabyBoy"
+                app:layout_constraintEnd_toEndOf="@+id/btnMenClothes"
+                app:layout_constraintStart_toStartOf="@+id/btnMenClothes"
+                app:layout_constraintTop_toBottomOf="@+id/btnMenClothes" />
+
+            <TextView
+                android:id="@+id/textView35"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="نســائي"
+                app:layout_constraintBottom_toBottomOf="@+id/textView34"
+                app:layout_constraintEnd_toEndOf="@+id/btnWomenClothes"
+                app:layout_constraintStart_toStartOf="@+id/btnWomenClothes"
+                app:layout_constraintTop_toTopOf="@+id/textView34" />
+
+            <TextView
+                android:id="@+id/textView36"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="ولادي"
+                app:layout_constraintBottom_toTopOf="@+id/btnBackBag"
+                app:layout_constraintEnd_toEndOf="@+id/btnBabyBoy"
+                app:layout_constraintStart_toStartOf="@+id/btnBabyBoy"
+                app:layout_constraintTop_toBottomOf="@+id/btnBabyBoy" />
+
+            <TextView
+                android:id="@+id/textView37"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="بنـــاتي"
+                app:layout_constraintBottom_toTopOf="@+id/btnHandBag"
+                app:layout_constraintEnd_toEndOf="@+id/btnBabyGirls"
+                app:layout_constraintStart_toStartOf="@+id/btnBabyGirls"
+                app:layout_constraintTop_toBottomOf="@+id/btnBabyGirls" />
+
+            <TextView
+                android:id="@+id/textView38"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="حقيبة يد"
+                app:layout_constraintEnd_toEndOf="@+id/btnHandBag"
+                app:layout_constraintStart_toStartOf="@+id/btnHandBag"
+                app:layout_constraintTop_toBottomOf="@+id/btnHandBag" />
+
+            <TextView
+                android:id="@+id/textView39"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="8dp"
+                android:text="حقيبة ظهر"
+                app:layout_constraintBottom_toTopOf="@+id/btnTravelBag"
+                app:layout_constraintEnd_toEndOf="@+id/btnBackBag"
+                app:layout_constraintStart_toStartOf="@+id/btnBackBag"
+                app:layout_constraintTop_toBottomOf="@+id/btnBackBag" />
+
+            <TextView
+                android:id="@+id/textView40"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="شنط سفر"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/btnTravelBag"
+                app:layout_constraintStart_toStartOf="@+id/btnTravelBag"
+                app:layout_constraintTop_toBottomOf="@+id/btnTravelBag" />
+
+        </android.support.constraint.ConstraintLayout>
+    </ScrollView>
+
+</android.support.constraint.ConstraintLayout>
